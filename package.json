@@ -32,5 +32,8 @@
     "zod": "^4.1.12",
     "zustand": "^5.0.8"
   },
+  "devDependencies": {
+    "@babel/core": "^7.25.2"
+  },
   "private": true
 }
